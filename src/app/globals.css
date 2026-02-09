@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fff1f2;
+  --foreground: #881337;
+  --love-50: #fff1f2;
+  --love-100: #ffe4e6;
+  --love-200: #fecdd3;
+  --love-300: #fda4af;
+  --love-400: #fb7185;
+  --love-500: #f43f5e;
+  --love-600: #e11d48;
+  --love-700: #be123c;
+  --love-800: #9f1239;
+  --love-900: #881337;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-love-50: var(--love-50);
+  --color-love-100: var(--love-100);
+  --color-love-200: var(--love-200);
+  --color-love-300: var(--love-300);
+  --color-love-400: var(--love-400);
+  --color-love-500: var(--love-500);
+  --color-love-600: var(--love-600);
+  --color-love-700: var(--love-700);
+  --color-love-800: var(--love-800);
+  --color-love-900: var(--love-900);
+
+  --animate-heartbeat: heartbeat 1.5s ease-in-out infinite;
+
+  @keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    25% { transform: scale(1.1); }
+    50% { transform: scale(1); }
+    75% { transform: scale(1.1); }
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 182, 193, 0.3);
+}
+
+.heart-glow {
+  filter: drop-shadow(0 0 8px rgba(244, 63, 94, 0.5));
+}
