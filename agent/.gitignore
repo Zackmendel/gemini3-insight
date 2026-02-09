@@ -1,0 +1,16 @@
+# Ignore virtual environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore logs
+*.log
+
+# Ignore session data and memory if it contains private info
+memory/
+*.tar.gz
+
+# Ignore local config if it contains keys (though logic is in scripts)
+.env
+.env*

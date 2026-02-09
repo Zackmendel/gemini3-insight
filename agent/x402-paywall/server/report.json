@@ -1,0 +1,11 @@
+{
+    "date": "2026-02-08",
+    "tvl": "$4,064,336,626",
+    "volume": "$548,716,343",
+    "users": 358056,
+    "transactions": 8406457,
+    "top_token": "WETH",
+    "fees_eth": 64.55,
+    "analysis": "Base activity remains high with over 8.4M transactions daily. TVL steady above $4B. User growth stable at 350k+ daily active users.",
+    "download_url": "https://dune.com/queries/6672017"
+}
